@@ -1,0 +1,11 @@
+Localhost, pagina para ver el visual
+
+http://localhost:7900/?autoconnect=1&resize=scale&password=secret
+
+
+esto es para crearlo, ya al haberlo creado
+docker run -d -p 4444:4444 -p 5900:5900 -p 7900:7900 selenium/standalone-chrome:latest
+
+como ya esta creado, entonces para no crear mas espacio en memoria:
+
+docker start <container>
